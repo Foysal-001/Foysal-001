@@ -1,58 +1,42 @@
-# 👋 Hi, I'm Foysal
+# Hi, I'm Foysal 👋
+
+**Computer Science student at BRAC University**
+
+Interested in intelligent systems, computer vision, and vision-language models. I enjoy building software, solving problems, and exploring research.
+
+---
+
+### Interests
+- Artificial Intelligence & Machine Learning
+- Computer Vision
+- Vision-Language Models
+- Algorithms & Problem Solving
+
+### Tech Stack
+
+**Languages**
+
+`C` `C++` `Python` `PHP`
+
+**Tools & Technologies**
+
+`Git` `Linux` `Laravel` `SQL`
+
+**Currently Exploring**
+
+`PyTorch` `Deep Learning` `Computer Vision`
+
+---
+
+### GitHub Activity
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Programmer;CSE+Student;Competitive+Coder;Building+Cool+Things" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Foysal-001&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Foysal-001&layout=compact&hide_border=true&theme=transparent" />
 </div>
 
 ---
 
-## 🧠 About Me
-- 🎓 CSE Student
-- 💻 Passionate about Competitive Programming
-- ⚡ Love minimal, clean, efficient code
-- 🚀 Currently improving problem-solving skills
+### Connect
 
----
-
-## 🛠️ Tech Stack
-
-```txt
-Languages   : C, C++, Python
-Tools       : Git, VS Code
-Focus       : Algorithms, Data Structures
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Foysal-001&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Foysal-001&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## 🔥 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Foysal-001&theme=tokyo-night&hide_border=true" />
-</div>
-
----
-
-## 🌌 Philosophy
-
-> "Code is not just syntax — it's a way to shape reality."
-
----
-
-## 📫 Connect
-
-- GitHub: https://github.com/Foysal-001
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Foysal-001&color=blue&style=flat" />
-</div>
+[GitHub](https://github.com/Foysal-001) · [LinkedIn](https://www.linkedin.com/in/md-foysal-ferdous-14753a292/) · [Codeforces](https://codeforces.com/profile/GRIDFALL___)
