@@ -24,7 +24,7 @@ Interested in intelligent systems, computer vision, and vision-language models. 
 
 **Currently Exploring**
 
-`PyTorch` `Deep Learning` `Computer Vision` `NLP` `VLMN`  
+`PyTorch` `Deep Learning` `Computer Vision` `NLP` `VLM`  
 
 ---
 
